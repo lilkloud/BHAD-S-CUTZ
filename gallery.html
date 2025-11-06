@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BHAD'S CUTZ Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <p>
+            <a href="https://wa.me/2348146223208" class="whatsapp-chat" target="_blank">💬 Chat us</a>
+        </p>
+        <div class="logo">
+            <h1><b>BHAD'S CUTZ</b></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+            </ul>
+        </nav> 
+    </header>
+
+    <section class="socials" >
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <img src="img/mad1.jpg" onclick="openLightbox(this)" alt="Style 1">
+            <img src="img/mad2.jpg" onclick="openLightbox(this)" alt="Style 2">
+            <img src="img/mad3.jpg" onclick="openLightbox(this)" alt="Style 3">
+            <img src="img/mad5.jpg" onclick="openLightbox(this)" alt="Style 1">
+            <img src="img/mad4.jpg" onclick="openLightbox(this)" alt="Style 2">
+            <img src="img/mad1.jpg" onclick="openLightbox(this)" alt="Style 1">
+            <img src="img/mad2.jpg" onclick="openLightbox(this)" alt="Style 2">
+            <img src="img/mad3.jpg" onclick="openLightbox(this)" alt="Style 3">
+            <img src="img/mad5.jpg" onclick="openLightbox(this)" alt="Style 1">
+            <img src="img/mad4.jpg" onclick="openLightbox(this)" alt="Style 2">
+            <img src="img/mad6.jpg" onclick="openLightbox(this)" alt="Style 3">
+            <img src="img/mad1.jpg" onclick="openLightbox(this)" alt="Style 1">
+            <img src="img/mad2.jpg" onclick="openLightbox(this)" alt="Style 2">
+            <img src="img/mad3.jpg" onclick="openLightbox(this)" alt="Style 3">
+            <video src="vid/VID-20250422-WA0003.mp4"  controls onclick="openLightbox(this)"></video>
+            <video src="vid/VID-20250422-WA0001.mp4"  controls onclick="openLightbox(this)"></video>
+            <video src="vid/VID-20250422-WA0002.mp4"  controls onclick="openLightbox(this)"></video>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Zoomed Style" style="display: none;">
+    <video id="lightbox-video" controls style="display: none; max-width: 90%; max-height: 90%;"></video>
+    </div>
+
+
+</body>
+</html>
